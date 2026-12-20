@@ -34,3 +34,13 @@ dev/cuda/global_norm
 
 # log files
 *.log
+
+*.ncu-rep*
+*.nsys-rep*
+*.sqlite
+cuda-keyring*
+*.html
+project/results/*
+!project/results/.gitkeep
+
+matmul_bench
