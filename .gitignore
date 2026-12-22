@@ -42,5 +42,8 @@ cuda-keyring*
 *.html
 project/results/*
 !project/results/.gitkeep
+!project/results/profiling
+project/results/profiling/*
+!project/results/profiling/.gitkeep
 
 matmul_bench
